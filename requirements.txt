@@ -1,0 +1,16 @@
+numpy
+pandas
+scikit-learn
+nltk
+spacy
+matplotlib
+seaborn
+scipy
+joblib
+xgboost
+lightgbm
+imblearn
+tqdm
+yellowbrick
+tensorflow
+pytest

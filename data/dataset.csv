@@ -1,0 +1,6 @@
+text,sentiment
+"This was an amazing experience",positive
+"Wow, what a fantastic performance",positive
+"I hate this film",negative
+"I love this movie",positive
+"This product is terrible",negative
